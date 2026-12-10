@@ -27,7 +27,7 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    - gridpin >=0.11.0,<0.12
+    - gridpin >=0.12.0,<0.13
     - mcp >=2.3,<3
     - typing_extensions >=4.13
 
