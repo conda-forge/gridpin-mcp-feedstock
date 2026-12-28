@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.0"
+  version: "0.11.0"
 
 package:
   name: gridpin-mcp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gridpin-mcp/gridpin_mcp-${{ version }}.tar.gz
-  sha256: 9ffdee156f51bf780221276647c31214c40b3e7e54f84431c77d7eec9c91c258
+  sha256: 25a45b70c63bf5116dcce153c85c5205bb1cedc757b8a94f8708d77e90a67236
 
 build:
   number: 0
@@ -27,7 +27,7 @@ requirements:
     - setuptools >=77
   run:
     - python >=${{ python_min }}
-    - gridpin >=0.13.0,<0.14
+    - gridpin >=0.14.0,<0.15
     - mcp >=2.3,<3
     - typing_extensions >=4.13
 
